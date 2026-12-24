@@ -4,11 +4,7 @@
 
 ## 在线游玩
 
-如果仓库已启用 GitHub Pages，可访问：
-
-```text
-https://crosszongh.github.io/naiwabomb/
-```
+[在线试玩奶蛙扫雷](https://crosszongh.github.io/naiwabomb/)
 
 ## 功能
 
