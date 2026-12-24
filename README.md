@@ -7,7 +7,7 @@
 如果仓库已启用 GitHub Pages，可访问：
 
 ```text
-https://你的用户名.github.io/naiwabomb/
+https://crosszongh.github.io/naiwabomb/
 ```
 
 ## 功能
